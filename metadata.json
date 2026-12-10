@@ -1,0 +1,6 @@
+{
+  "name": "ValidBench",
+  "description": "Interactive neural network validation suite for comparing overfitting diagnostics, L2 weight decay, dropout, and early stopping across train, validation, and test splits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
